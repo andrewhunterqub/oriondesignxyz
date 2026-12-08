@@ -735,36 +735,36 @@
   "type": "Tool",
   "title": "Assembly Time Estimator",
   "path": "/tools/assembly-time.html",
-  "added": "2026-03-12T09:37:22.000Z"
+  "added": "2026-03-12T10:00:30.000Z"
  },
  {
   "type": "Guide",
   "title": "Estimating Assembly Time During Design",
   "path": "/guides/assembly-time-estimate.html",
-  "added": "2026-03-12T09:37:22.000Z"
- },
- {
-  "type": "Guide",
-  "title": "Sustainable Product Design: A Practical Guide",
-  "path": "/guides/sustainable-product-design.html",
-  "added": "2026-03-12T09:37:22.000Z"
- },
- {
-  "type": "Guide",
-  "title": "When Does Injection Moulding Become Cheaper?",
-  "path": "/guides/injection-mould-break-even.html",
-  "added": "2026-03-12T09:37:22.000Z"
+  "added": "2026-03-12T10:00:30.000Z"
  },
  {
   "type": "Tool",
   "title": "Manufacturing Payoff Visualiser",
   "path": "/tools/manufacturing-payoff.html",
-  "added": "2026-03-11T16:55:14.000Z"
+  "added": "2026-03-12T10:00:30.000Z"
  },
  {
   "type": "Tool",
   "title": "Product Purpose Framework: Idea Review Tool",
   "path": "/tools/product-purpose.html",
-  "added": "2026-03-11T16:55:14.000Z"
+  "added": "2026-03-12T10:00:30.000Z"
+ },
+ {
+  "type": "Guide",
+  "title": "Sustainable Product Design: A Practical Guide",
+  "path": "/guides/sustainable-product-design.html",
+  "added": "2026-03-12T10:00:30.000Z"
+ },
+ {
+  "type": "Guide",
+  "title": "When Does Injection Moulding Become Cheaper?",
+  "path": "/guides/injection-mould-break-even.html",
+  "added": "2026-03-12T10:00:30.000Z"
  }
 ]
